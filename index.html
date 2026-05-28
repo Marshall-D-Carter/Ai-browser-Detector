@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI Object Detector</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>AI Object Detector</h1>
+
+    <div class="video-container">
+
+        <video
+            id="video"
+            autoplay
+            playsinline
+        ></video>
+
+        <canvas id="canvas"></canvas>
+
+    </div>
+
+    <div class="info">
+
+        <p id="fps">FPS: 0</p>
+
+        <p id="objects">Objects: 0</p>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
